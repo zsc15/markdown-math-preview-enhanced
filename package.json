@@ -1,7 +1,7 @@
 {
-  "name": "markdown-preview-enhanced",
+  "name": "markdown-math-preview-enhanced",
   "displayName": "%displayName%",
-  "version": "0.8.20",
+  "version": "0.8.22",
   "description": "%description%",
   "categories": [
     "Other"
@@ -10,9 +10,9 @@
     "markdown"
   ],
   "bugs": {
-    "url": "https://github.com/shd101wyy/vscode-markdown-preview-enhanced/issues"
+    "url": "https://github.com/zsc15/markdown-math-preview-enhanced/issues"
   },
-  "repository": "https://github.com/shd101wyy/vscode-markdown-preview-enhanced",
+  "repository": "https://github.com/zsc15/markdown-math-preview-enhanced",
   "license": "NCSA",
   "contributors": [
     "shd101wyy",
@@ -20,7 +20,7 @@
     "gabyx",
     "mavaddat"
   ],
-  "publisher": "shd101wyy",
+  "publisher": "zsc15",
   "main": "./out/native/extension.js",
   "browser": "./out/web/extension.js",
   "scripts": {
@@ -732,5 +732,5 @@
   "engines": {
     "vscode": "^1.70.0"
   },
-  "icon": "media/mpe.png"
+  "icon": "media/mpev2.png"
 }

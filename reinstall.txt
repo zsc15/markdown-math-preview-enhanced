@@ -1,0 +1,7 @@
+Push-Location "c:\Users\zsc\Documents\zhongdeng_math\markdown-preview-enhanced"
+npm version patch --no-git-tag-version
+npm run build
+npx @vscode/vsce package --no-yarn --no-dependencies
+$vsix = Get-ChildItem -File -Filter "markdown-math-preview-enhanced-*.vsix" | Sort-Object LastWriteTime -Descending | Select-Object -First 1
+code --install-extension "$($vsix.FullName)" --force
+Pop-Location

@@ -113,7 +113,7 @@ class NotebooksManager {
       vscodeMPEConfig.previewColorScheme,
     );
 
-    const mergedConfig: Partial<MarkdownPreviewEnhancedConfig> = {
+    let mergedConfig: Partial<MarkdownPreviewEnhancedConfig> = {
       ...vscodeMPEConfig,
       ...globalConfig,
       ...workspaceConfig,
@@ -125,14 +125,19 @@ class NotebooksManager {
     if (vscodeMPEConfig.enableMathJaxEquationNumbering) {
       const baseMathjaxConfig = mergedConfig.mathjaxConfig ?? {};
       const texConfig = (baseMathjaxConfig as any).tex ?? {};
-      mergedConfig.mathjaxConfig = {
-        ...baseMathjaxConfig,
-        tex: {
-          ...texConfig,
-          tags: 'all',
+      mergedConfig = {
+        ...mergedConfig,
+        mathjaxConfig: {
+          ...baseMathjaxConfig,
+          tex: {
+            ...texConfig,
+            // Number only AMS math environments (e.g. equation),
+            // but not plain display math like \[...\] and $$...$$.
+            tags: 'ams',
+          },
         },
+        mathRenderingOption: 'MathJax',
       };
-      mergedConfig.mathRenderingOption = 'MathJax';
     }
 
     return mergedConfig;
