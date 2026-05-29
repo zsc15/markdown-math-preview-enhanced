@@ -1,9 +1,11 @@
-// Place your settings in this file to overwrite default and user settings.
 {
-  "files.exclude": {
-    "out": false // set this to true to hide the "out" folder with the compiled JS files
-  },
-  "search.exclude": {
-    "out": true // set this to false to include "out" folder in search results
-  }
+  "markdown-preview-enhanced.usePandocParser": false,
+  // "markdown-preview-enhanced.mathRenderingOption": "KaTeX",
+  "markdown-preview-enhanced.mathRenderingOption": "MathJax",
+  "markdown-preview-enhanced.enableMathJaxEquationNumbering": true,
+  // "markdown-preview-enhanced.usePandocParser": true,
+  "markdown-preview-enhanced.automaticallyShowPreviewOfMarkdownBeingEdited": true,
+  "markdown-preview-enhanced.enableScriptExecution": false,
+  "markdown-preview-enhanced.scrollSync": true,
+  "markdown-preview-enhanced.previewTheme": "github-light.css"
 }
